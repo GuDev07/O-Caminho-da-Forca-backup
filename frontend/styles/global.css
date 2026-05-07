@@ -1,0 +1,503 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hidden {
+    display: none;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.medievalsharp-light {
+  font-family: "MedievalSharp", cursive;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.medievalsharp-regular {
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.medievalsharp-bold {
+  font-family: "MedievalSharp", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cinzel-decorative-regular {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cinzel-decorative-bold {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cinzel-decorative-black {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+#app {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.app-geral{
+    background: linear-gradient(to bottom, #271e17, #33261c);
+}
+
+.app-jornada{
+    background: linear-gradient(to bottom, #32718e, #021630);
+}
+
+.app-eclipse {
+    background: linear-gradient(to bottom, #4d1427, #180109);
+}
+
+.app-espada {
+    background: linear-gradient(to bottom, #585757, #020201);
+}
+
+.app-proposito {
+    background: linear-gradient(to bottom, #53344d, #25131b);
+}
+
+#sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 15vw;
+    height: 100vh;
+    padding: 20px 10px;
+    border-radius: 0 24px 24px 0;
+    background-color: #3C3834;
+    background-image: url('../assets/pages/forca/textura-couro-hd.png');
+    background-size: 300% 100%;
+    background-position: center;
+    color: #FCFCFC;
+}
+
+.div-button {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.metal-button {
+    padding: 20px 10px;
+    font-size: 16px;
+    cursor: pointer;
+    min-width: 90%;
+    min-height: auto;
+    background: transparent;
+    background-image: url('../assets/pages/forca/button-moldure.png');
+    background-size: 100% 100%;
+    border: none;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+    color: #FCFCFC;
+    font-weight: bold;
+    box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+
+.div-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 20px;
+    width: 90%;
+    margin-bottom: 20px;
+    background-image: url('../assets/pages/forca/Pedra-moldura.png');
+    background-size: 100% 100%;
+}
+
+.foto-frame {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.45) 1.95px 1.95px 2.6px;
+}
+
+.foto-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('../assets/borders/Bronze-Moldure.png') center/cover no-repeat;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.div-perfil .foto-perfil {
+    border-radius: 50%;
+    width: 70%;
+    height: 70%;
+    object-fit: cover;
+}
+
+.div-perfil button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    border-radius: 5px;
+    color: #FCFCFC;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.div-perfil button:hover {
+    background-color: #1c1c1c1c;
+    color: #AD9D8A;
+}
+
+.div-perfil button:active {
+    transform: translateY(2px);
+    color: #AD9D8A;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 2px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -1px 0px inset;
+}
+
+.metal-button.active {
+    background-image: url('../assets/pages/forca/button-active.png');
+    background-size: 100% 100%;
+    color: #AD9D8A;
+}
+
+#content {
+    width: 85vw;
+    height: 100vh;
+}
+
+.dash-geral {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url('../assets/pages/forca/forca-backgroundi.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+}
+
+.dash-jornada {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url('../assets/pages/jornada/Going-Marry-Realistic.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: none;
+}
+
+.dash-eclipse {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url('../assets/pages/eclipse/eclipse-berserk.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: none;
+}
+
+.dash-espada {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url('../assets/pages/espada/miyamoto-musashi-katana-vagabond-thumb.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: none;
+}
+
+.dash-proposito {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url('../assets/pages/proposito/canute-vinland-saga.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: none;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.conteudo-horizontal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.cabecalhos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 20px;
+    font-weight: bold;
+}
+
+.corpo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.centralizar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.cima {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    width: 100%;
+    height: 50%;
+    align-items: center;
+}
+
+.baixo {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    height: 50%;
+    justify-content: center;
+}
+
+.container-mensagem {
+    background-image: url('../assets/pages/forca/Message-modal.png');
+    background-position: center;
+    background-size: 100% 100%;
+    min-width: 600px;
+    max-width: 900px;
+    min-height: 300px;
+    padding: 40px;
+}
+
+.container-mensagem-limited-width {
+    background-image: url('../assets/pages/forca/Message-modal.png');
+    background-position: center;
+    background-size: 100% 100%;
+    width: 600px;
+    height: 300px;
+    padding: 40px;
+}
+
+.titulo-mensagem {
+    font-size: 24px;
+    color: goldenrod;
+    text-align: center;
+}
+
+.corpo-mensagem {
+    font-size: 20px;
+    color: #E5E5E5;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.corpo-mensagem-destaque {
+    color: rgb(192, 146, 30);
+    text-align: center;
+    font-weight: bold;
+}
+
+.corpo-mensagem-destaque-red {
+    color: #dd0836;
+    text-align: center;
+    font-weight: bold;
+}
+
+.corpo-mensagem-destaque-blue {
+    color: #53b8e7;
+    text-align: center;
+    font-weight: bold;
+}
+
+.vertical{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vertical-cem{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.horizontal{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.app-corpo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 65%;
+}
+
+.rodape{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 35%;
+}
+
+.direita {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+}
+
+.esquerda {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+}
+
+.direita-setenta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    height: 100%;
+}
+
+.esquerda-trinta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    height: 100%;
+}
+
+.esquerda-sessenta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60%;
+    height: 100%;
+}
+
+.direita-quarenta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    height: 100%;
+}
+
+@keyframes toastPopUp {
+    0% {
+        opacity: 0;
+        transform: translateY(10px) translateX(-50%);
+        -webkit-transform: translateY(10px) translateX(-50%);
+        -moz-transform: translateY(10px) translateX(-50%);
+        -ms-transform: translateY(10px) translateX(-50%);
+        -o-transform: translateY(10px) translateX(-50%);
+}
+    100% {
+        opacity: 1;
+        transform: translateY(0) translateX(-50%);
+        -webkit-transform: translateY(0) translateX(-50%);
+        -moz-transform: translateY(0) translateX(-50%);
+        -ms-transform: translateY(0) translateX(-50%);
+        -o-transform: translateY(0) translateX(-50%);
+}
+}
+
+.toast {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+    -webkit-transition: opacity 0.5s ease-in-out;
+    -moz-transition: opacity 0.5s ease-in-out;
+    -ms-transition: opacity 0.5s ease-in-out;
+    -o-transition: opacity 0.5s ease-in-out;
+    animation: ease-in-out 0.5s toastPopUp;
+    -webkit-animation: ease-in-out 0.5s toastPopUp;
+}
+
+.good {
+    background-color: #4CAF50;
+    font-weight: bold;
+}
+
+.advise {
+    background-color: #FFC107;
+    font-weight: bold;
+}
+
+.error {
+    background-color: #F44336;
+    font-weight: bold;
+}
