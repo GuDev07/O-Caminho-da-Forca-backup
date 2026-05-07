@@ -1,5 +1,10 @@
 # O CAMINHO DA FORÇA
 
+## Atenção
+Este é um repositório de backup e pode estar desatualizado, para acessar o repositório original atualizado acesse [O-Caminho-da-Forca](https://github.com/Vstavo/O-Caminho-da-Forca)
+
+***
+
 ## Introdução
 "O CAMINHO DA FORÇA" é um projeto acadêmico desenvolvido com o objetivo de integrar a nota da matéria de Pesquisa e Inovação, como sendo o Projeto Induvidual, desenvolvido pelo aluno Gustavo Vieira Santana, estudante da SPTech (São Paulo Tech School) no primeiro semestre de 2026, no curso de ADS (Análise e Desenvolvimento de Sistemas) turma B.
 ***
